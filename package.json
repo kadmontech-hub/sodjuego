@@ -1,0 +1,11 @@
+{
+  "name": "sod-runner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SØD Runner — endless runner web game",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check game.js && node --check build.mjs"
+  }
+}
